@@ -14,8 +14,7 @@ import EditarAluno from './pages/EditarAluno'
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/alunos" element={<Alunos />} />
           <Route path="/novoaluno" element={<NovoAluno />} />
-          <Route path="/editaraluno" element={<EditarAluno />} />
-
+          <Route path="/editaraluno/:id" element={<EditarAluno />} /> 
           
         </Routes>
       </BrowserRouter>

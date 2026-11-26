@@ -16,8 +16,12 @@ function Alunos() {
 
     const navegar = useNavigate()
 
-    async function NovoAlunoPage() {
+    function NovoAlunoPage() {
         navegar('/NovoAluno')
+    }
+
+    function EditarAlunoPage(id) {
+        navegar(`/EditarAluno/${id}`)
     }
 
     useEffect(() => {
@@ -82,7 +86,7 @@ function Alunos() {
                                                 <td>{aluno.nome}</td>
                                                 <td>{aluno.email}</td>
                                                 <td>
-                                                <button className="botao-acao">
+                                                <button className="botao-acao" onClick={() => EditarAlunoPage(aluno.id)}>
                                                 Editar
                                                 </button>
                                                 <button className="botao-acao botao-excluir">

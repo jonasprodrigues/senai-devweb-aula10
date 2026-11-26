@@ -3,14 +3,19 @@ import { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { supabase } from '../supabase'
 import PaginaLayout from '../components/PaginaLayout'
-import './NovoAluno.css'
+import './EditarAluno.css'
 
-function Aluno() {
+function EditarAluno() {
 
     const { id } = useParams()
     const navegar = useNavigate()
     const [nome, setNome] = useState('')
     const [email, setEmail] = useState('')
+
+    function Voltar() {
+        navegar('/Alunos')
+    }
+
 
     useEffect(() => {
 
@@ -56,7 +61,7 @@ function Aluno() {
 
     return (
         <PaginaLayout>
-            <div className="pagina-novo-aluno">
+            <div className="pagina-editar-aluno">
                 <h1>Editar aluno</h1>
                 <form onSubmit={atualizarAluno}>
                     <div className="campo-formulario">
@@ -79,12 +84,17 @@ function Aluno() {
                         Salvar alterações
                     </button>
                 </form>
+
+                <br />
+                <button onClick={Voltar}>
+                        Voltar
+                </button>
             </div>
         </PaginaLayout>
     )
 }
 
-export default Aluno
+export default EditarAluno
 
 
 
