@@ -59,11 +59,11 @@ git add .
 git commit -m "Minha Escola - aula 6 "
 
 5. Criar um novo repositório no GitHub
-https://github.com/jonasprodrigues/senai-devweb-aula6.git
+https://github.com/jonasprodrigues/senai-devweb-aula7.git
 
 6. Conectar ao novo repositório
 git branch -M main
-git remote add origin https://github.com/jonasprodrigues/senai-devweb-aula6.git
+git remote add origin https://github.com/jonasprodrigues/senai-devweb-aula7.git
 
 7. Enviar o projeto
 git push -u origin main
