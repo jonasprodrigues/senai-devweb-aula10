@@ -42,30 +42,23 @@ npm.cmd run dev
 
 1. Inicializar o Git na Pasta src
 cd src
+git remote set-url origin https://github.com/jonasprodrigues/senai-devweb-aula8.git
 git init
-
-2. Adicionar parametros no arquivo .gitignore
-@"
-node_modules/
-dist/
-.env
-.env.local
-"@ | Add-Content .gitignore
-
-3. Adicionar os arquivos
+ 
+2. Adicionar os arquivos
 git add .
 
-4. Criar o primeiro commit
+3. Criar o primeiro commit
 git commit -m "Minha Escola - aula 6 "
 
-5. Criar um novo repositório no GitHub
-https://github.com/jonasprodrigues/senai-devweb-aula7.git
+4. Criar um novo repositório no GitHub
+https://github.com/jonasprodrigues/senai-devweb-aula8.git
 
-6. Conectar ao novo repositório
+5. Conectar ao novo repositório
 git branch -M main
-git remote add origin https://github.com/jonasprodrigues/senai-devweb-aula7.git
+git remote add origin https://github.com/jonasprodrigues/senai-devweb-aula8.git
 
-7. Enviar o projeto
+6. Enviar o projeto
 git push -u origin main
 
 # Criar novo commit e subir para o github
