@@ -24,6 +24,29 @@ function Alunos() {
         navegar(`/EditarAluno/${id}`)
     }
 
+    async function ExcluirAluno(id) {
+        const confirmar = window.confirm('Deseja mesmo excluir o aluno?')
+
+        if (!confirmar) {
+            // Selecionou não
+            return
+        }
+
+        const { error } = await supabase
+            .from('alunos')
+            .delete()
+            .eq('id', id)
+
+        if (error) {
+            alert('Erro ao excluir aluno: ' + error.message)
+        } else {
+            alert('Aluno excluído com sucesso!')
+
+            // Atualiza a lista de alunos
+            setAlunos(alunos.filter(aluno => aluno.id !== id))
+        }
+    }
+
     useEffect(() => {
 
         async function buscarAlunos() {
@@ -89,7 +112,7 @@ function Alunos() {
                                                 <button className="botao-acao" onClick={() => EditarAlunoPage(aluno.id)}>
                                                 Editar
                                                 </button>
-                                                <button className="botao-acao botao-excluir">
+                                                <button className="botao-acao botao-excluir" onClick={() => ExcluirAluno(aluno.id)}>
                                                 Excluir
                                                 </button>
                                                 </td>
