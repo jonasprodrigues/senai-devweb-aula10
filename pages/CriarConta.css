@@ -1,0 +1,64 @@
+.pagina-login {
+
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #f0f2f5;
+padding: 20px;
+box-sizing: border-box;
+ }
+
+.formulario-cadastrar {
+
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+    box-sizing: border-box;
+}
+
+.formulario-cadastrar-campos {
+   display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+ .formulario-cadastrar h1 {
+    color: #1e3a5f;
+    font-size: 24px;
+    text-align: center;
+ }
+
+ .formulario-cadastrar h2 {
+
+    color: #555;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 25px;
+ }
+
+.formulario-cadastrar button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #aa99e6 !important;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  width: 160px !important;
+    }
+
+.formulario-cadastrar input {
+
+    background-color: white;
+    width: 190%;
+    height: 30px;
+    max-width: 400px;
+    border: 1px solid #ccc;
+}

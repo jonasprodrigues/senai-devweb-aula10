@@ -1,6 +1,6 @@
 import { supabase } from '../supabase'
 import { useState, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import CampoTexto from '../components/CampoTexto'
 import Botao from '../components/Botao'
 import './Login.css'
@@ -46,22 +46,31 @@ supabase.auth.signInWithPassword({
         <h2>Entrar no sistema</h2>
 
         <CampoTexto
-        label="E-mail"
+        label="E-mail "
         tipo="text"
         value={email}
         onChange={(evento) => setEmail(evento.target.value)}
     />
 
         <CampoTexto
-        label="Senha"
+        label="Senha "
         tipo="password"
         value={senha}
         onChange={(evento) => setSenha(evento.target.value)}
     />
-
+        <br />
        <Botao type="submit">Entrar</Botao>
+
+       <p>Ainda não possui uma conta?</p>
+
+			<Link to="/criar-conta">
+				CRIAR CONTA
+			</Link>
      </form>
+
+     
     </div>
+    
    )
 }
 

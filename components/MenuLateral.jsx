@@ -26,13 +26,13 @@ usuário para a página de login ao clicar no botão de sair
           <h2>Menu</h2>
          <ul>
             <li>
-                <a href="#">Dashboard</a>
+                <a href="/dashboard">Dashboard</a>
                </li>
                <li>
                    <a href="/alunos">Alunos</a>
                </li>
                <li>
-                    <a href="#">Professores</a>
+                    <a href="/Professores">Professores</a>
              </li>
          </ul>
 
